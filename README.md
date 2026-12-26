@@ -16,7 +16,7 @@ Because our primary analyses used UK Biobank data, we cannot publicly share any 
 ## Citing this work
 > The MULTI Consortium et al., 2026. **Sleep chart of biological aging clocks in middle and late life**. ***<ins>Nature</ins>***, [Paper in PDF](https://www.nature.com/articles/s41586-026-10524-5)
 
-> > Anagnostakis, 2026. **Association of sleep duration with Alzheimer's disease and cognition**. ***<ins>Alzheimer's & Dementia</ins>***, [Paper in PDF](https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.71528)
+> Anagnostakis, 2026. **Association of sleep duration with Alzheimer's disease and cognition**. ***<ins>Alzheimer's & Dementia</ins>***, [Paper in PDF](https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/alz.71528)
 
 > Wen, 2026. **Too little or too much sleep is linked with faster ageing throughout the body**. ***<ins>Nature Research Briefing</ins>***, [Paper in PDF](https://www.nature.com/articles/d41586-026-01564-y)
 
